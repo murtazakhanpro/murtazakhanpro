@@ -37,7 +37,15 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 - **Data Science Intern, Oasis Infobyte** · Remote, Sep–Nov 2026. Built classification, regression, TF-IDF/SVM spam filtering, and regional unemployment analytics pipelines.
 - **Machine Learning Intern, CodeAlpha** · Remote. Built modular, cross-validated ML pipelines evaluated with precision, recall, F1 and ROC-AUC.
-- **Credentials:** DeepLearning.AI Machine Learning Specialization and Google AI Fundamentals.
+- **Credentials:** DeepLearning.AI Machine Learning Specialization.
+
+## Verified digital badges
+
+[![Google AI Fundamentals](https://img.shields.io/badge/Google%20AI%20Fundamentals-Coursera-4285F4)](https://www.credly.com/earner/earned/badge/3441b766-1f09-4a2b-8f55-e18811939b9e)
+[![Google AI for Brainstorming and Planning](https://img.shields.io/badge/Google%20AI%20for%20Brainstorming%20and%20Planning-Coursera-4285F4)](https://www.credly.com/earner/earned/badge/6a6c4107-8799-4ccf-af36-4ffcc3cbab6d)
+[![C++ Essentials 1](https://img.shields.io/badge/C%2B%2B%20Essentials%201-Cisco-00BCEB)](https://www.credly.com/earner/earned/badge/7738bc76-65c7-4bef-9d69-7143aa785b9a)
+
+[Credly badge wallet](https://www.credly.com/users/murtazakhanpro)
 
 ## Production stack
 
