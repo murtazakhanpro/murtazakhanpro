@@ -61,8 +61,20 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 ## GitHub activity
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&theme=github_dark)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&theme=github_dark)
+<div align="center">
+	<img width="100%" src="https://streak-stats.demolab.com/?user=murtazakhanpro&amp;hide_border=false&amp;card_width=896&amp;background=0B0F14&amp;border=1E293B&amp;stroke=1E293B&amp;ring=8B5CF6&amp;fire=76B900&amp;currStreakNum=10B981&amp;sideNums=E2E8F0&amp;currStreakLabel=8B5CF6&amp;sideLabels=E2E8F0&amp;dates=E2E8F0" alt="GitHub streak for murtazakhanpro" />
+</div>
+
+<table width="100%" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="0" cellspacing="12">
+	<tr>
+		<td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+			<img width="100%" src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&amp;show_icons=true&amp;bg_color=0B0F14&amp;border_color=1E293B&amp;title_color=8B5CF6&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;ring_color=8B5CF6&amp;hide_border=true&amp;count_private=true&amp;card_width=430" alt="Ghulam Murtaza Khan's GitHub stats" />
+		</td>
+		<td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+			<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&amp;layout=compact&amp;bg_color=0B0F14&amp;border_color=1E293B&amp;title_color=8B5CF6&amp;text_color=E2E8F0&amp;icon_color=76B900&amp;hide_border=true&amp;card_width=430" alt="Most used programming languages for murtazakhanpro" />
+		</td>
+	</tr>
+</table>
 
 ## Connect
 
