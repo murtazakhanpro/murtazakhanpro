@@ -48,6 +48,10 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 [Credly badge wallet](https://www.credly.com/users/murtazakhanpro)
 
+## Current learning
+
+[Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) · DeepLearning.AI and Stanford Online — in progress, 1 of 3 courses completed.
+
 ## Production stack
 
 - **AI & LLMs** — LangChain, LangGraph, RAG, OpenAI, Anthropic, Groq, Hugging Face, n8n
