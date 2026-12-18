@@ -1,4 +1,4 @@
-# Murtaza Ali
+# Ghulam Murtaza Khan
 
 ## AI & Machine Learning Systems Engineer
 
