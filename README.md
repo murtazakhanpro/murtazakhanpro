@@ -2,40 +2,49 @@
 
 ## AI & Machine Learning Systems Engineer
 
-I build production-oriented AI applications that connect models, APIs, and user interfaces. My focus is agentic workflows, retrieval-augmented generation (RAG), computer vision, and full-stack AI systems in Python and TypeScript.
-
-## Core stack
-
-- **AI, LLMs & agents** — LangChain, LangGraph, RAG, OpenAI, Anthropic and Groq APIs, Hugging Face, computer vision
-- **Backend & infrastructure** — Python, FastAPI, Node.js, Docker, n8n, REST APIs
-- **Frontend** — React, Vite, TypeScript, JavaScript, Tailwind CSS
+I ship end-to-end AI systems that connect model inference to usable web applications.
+My work spans agent orchestration, retrieval-augmented generation, and real-time computer vision.
+I build Python and TypeScript services that bring these capabilities into full-stack products.
 
 ## Selected systems
 
-### [Swift-HCM Lite](https://github.com/murtazakhanpro/Swift-HCM-Lite)
-**Problem:** Bring workforce records, attendance, leave, and payroll into one application.  
-**Architecture:** React dashboards backed by a FastAPI service and relational storage.  
-**Stack:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL/SQLite.
+### [WaveNest Studio](https://wavenest.vercel.app)
+**Challenge:** Give audio creators a browser workspace for evaluating references and sound.  
+**Architecture:** Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.  
+**Stack:** Next.js, TypeScript, Web Audio API.
+
+### Real-Time Urban Traffic Detection & Tracking
+**Challenge:** Detect and track multiple road users in dense Saddar, Karachi traffic footage.  
+**Architecture:** Ultralytics YOLOv11 performs multi-class detection and ByteTrack associates detections across frames.  
+**Stack:** Python, YOLOv11, ByteTrack, OpenCV.
 
 ### [Vision Studio](https://github.com/murtazakhanpro/Vision_Studio)
-**Problem:** Make multiple computer vision tasks accessible through a single interface.  
-**Architecture:** Flask serves image, video, and webcam inference with CPU-based YOLO models and Docker deployment.  
-**Stack:** Python, Flask, Ultralytics, OpenCV, PyTorch, Docker.
+**Challenge:** Serve multiple computer vision tasks through one interface.  
+**Architecture:** CPU-optimized Flask inference supports object detection, instance segmentation, pose estimation, and oriented bounding boxes in a Docker container.  
+**Stack:** Python, Flask, Ultralytics, PyTorch, OpenCV, Docker.
 
-### [WaveNest Studio](https://github.com/murtazakhanpro/wavenest) · Private repository
-**Problem:** Give audio creators a way to inspect sound and compare references.  
-**Architecture:** Next.js application with browser-based Web Audio analysis and server routes for reference loading.  
-**Stack:** Next.js, TypeScript, Web Audio API, Tailwind CSS.
+### Agentic AI & RAG Automation Suite
+**Challenge:** Connect retrieval and multi-step reasoning to repeatable business workflows.  
+**Architecture:** LangGraph and LangChain orchestrate agents and retrieval, FastAPI serves application endpoints, and n8n coordinates integrations with LLM APIs.  
+**Stack:** LangGraph, LangChain, FastAPI, OpenAI, Anthropic, Groq, n8n.
 
-### [Sahulat](https://github.com/fizabaneen/sahulat-home-services-ui) · Collaborator repository
-**Problem:** Help people in Karachi find and book everyday services.  
-**Architecture:** Responsive React frontend with local booking storage, scoped to a hackathon prototype.  
-**Stack:** React, Vite, Tailwind CSS.
+### [Swift-HCM Lite](https://github.com/murtazakhanpro/Swift-HCM-Lite)
+**Challenge:** Unify attendance, leave, and payroll workflows.  
+**Architecture:** React and TypeScript dashboards connect to a FastAPI service using SQLAlchemy and PostgreSQL.  
+**Stack:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL.
 
-### [Data Science Portfolio](https://github.com/murtazakhanpro/enterprise-data-science-portfolio)
-**Problem:** Explore repeatable modeling approaches for business data.  
-**Architecture:** Project-based experiments covering preprocessing, model evaluation, and application interfaces.  
-**Stack:** Python, scikit-learn, pandas, FastAPI, Streamlit.
+## Experience & credentials
+
+- **Data Science Intern, Oasis Infobyte** · Remote, Sep–Nov 2026. Built classification, regression, TF-IDF/SVM spam filtering, and regional unemployment analytics pipelines.
+- **Machine Learning Intern, CodeAlpha** · Remote. Built modular, cross-validated ML pipelines evaluated with precision, recall, F1 and ROC-AUC.
+- **Credentials:** DeepLearning.AI Machine Learning Specialization and Google AI Fundamentals.
+
+## Production stack
+
+- **AI & LLMs** — LangChain, LangGraph, RAG, OpenAI, Anthropic, Groq, Hugging Face, n8n
+- **Computer vision & ML** — PyTorch, YOLOv11, ByteTrack, OpenCV, scikit-learn
+- **Backend & infrastructure** — Python, FastAPI, Flask, Node.js, Docker, PostgreSQL, REST APIs
+- **Frontend** — React, Next.js, TypeScript, Vite, Tailwind CSS
 
 ## GitHub activity
 
@@ -44,6 +53,6 @@ I build production-oriented AI applications that connect models, APIs, and user 
 
 ## Connect
 
-Open to international remote engineering roles, research collaborations, and AI systems projects.
+Open to international remote AI engineering roles and research collaborations.
 
-[Portfolio](https://www.murtazaalikhan.com) · [LinkedIn](https://www.linkedin.com/in/murtazakhanworld) · [Email](mailto:murtazakhan.mzk@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/murtazakhanworld) · [Kaggle](https://www.kaggle.com/murtazakhanpro) · [ORCID](https://orcid.org/0009-0004-4797-1266) · [Email](mailto:murtazakhan.mzk@gmail.com)
