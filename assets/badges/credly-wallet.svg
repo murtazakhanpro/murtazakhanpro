@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="28" viewBox="0 0 170 28" role="img" aria-labelledby="title">
+	<title id="title">Credly badge wallet</title>
+	<style>
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf') format('truetype'); }
+		text { fill: #58A6FF; font: 600 14px 'Bricolage Grotesque', sans-serif; }
+	</style>
+	<text x="0" y="19">Credly badge wallet</text>
+	<path d="M140 14h12m-5-5 5 5-5 5" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

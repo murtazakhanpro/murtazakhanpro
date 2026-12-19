@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="58" viewBox="0 0 200 58" role="img" aria-labelledby="title">
+	<title id="title">Supervised Machine Learning: Regression and Classification — DeepLearning.AI · Stanford Online</title>
+	<style>
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 400; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRviyM0.ttf') format('truetype'); }
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf') format('truetype'); }
+		.title { fill: #E2E8F0; font: 600 13px 'Bricolage Grotesque', sans-serif; }
+		.issuer { fill: #94A3B8; font: 400 10px 'Bricolage Grotesque', sans-serif; }
+	</style>
+	<text class="title" x="100" y="17" text-anchor="middle">Supervised Machine Learning</text>
+	<text class="title" x="100" y="33" text-anchor="middle">Regression &amp; Classification</text>
+	<text class="issuer" x="100" y="53" text-anchor="middle">DeepLearning.AI · Stanford Online</text>
+</svg>

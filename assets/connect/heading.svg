@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="42" viewBox="0 0 170 42" role="img" aria-labelledby="title">
+	<title id="title">Connect</title>
+	<style>
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 700; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvfzlyM0.ttf') format('truetype'); }
+		text { fill: #E2E8F0; font: 700 26px 'Bricolage Grotesque', sans-serif; }
+	</style>
+	<text x="0" y="31">Connect</text>
+</svg>

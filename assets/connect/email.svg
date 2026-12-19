@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="40" viewBox="0 0 94 40" role="img" aria-labelledby="title">
+	<title id="title">Email</title>
+	<style>
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf') format('truetype'); }
+		text { fill: #E2E8F0; font: 600 14px 'Bricolage Grotesque', sans-serif; }
+	</style>
+	<rect x="0.5" y="0.5" width="93" height="39" rx="10" fill="#111827" stroke="#1E293B"/>
+	<g transform="translate(10 10)" fill="none" stroke="#FF6B6B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+		<rect x="1" y="2" width="21" height="16" rx="2"/>
+		<path d="m2 4 9.5 7L21 4"/>
+	</g>
+	<text x="40" y="25">Email</text>
+</svg>
