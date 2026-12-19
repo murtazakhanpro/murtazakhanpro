@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="195" viewBox="0 0 460 195" role="img" aria-labelledby="title description">
+	<title id="title">murtazakhanpro's GitHub Stats</title>
+	<desc id="description">GitHub stars, commits, pull requests, issues, and repositories contributed to during the last year.</desc>
+	<style>
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 400; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvRviyM0.ttf') format('truetype'); }
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 500; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvSniyM0.ttf') format('truetype'); }
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 600; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvcXlyM0.ttf') format('truetype'); }
+		@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 700; src: url('https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpMXuECpwUxJBOm_OJWiaaD30YfKfjZZoLvfzlyM0.ttf') format('truetype'); }
+		.card { fill: #0B0F14; stroke: #1E293B; }
+		.heading { fill: #8B5CF6; font: 700 16px 'Bricolage Grotesque', sans-serif; }
+		.label, .value { fill: #E2E8F0; font: 600 13px 'Bricolage Grotesque', sans-serif; }
+		.value { font-weight: 700; }
+	</style>
+	<rect class="card" x="0.5" y="0.5" width="459" height="194" rx="10"/>
+	<text class="heading" x="24" y="35">murtazakhanpro's GitHub Stats</text>
+	<g>
+		<path d="m12 2.7 2.85 5.78 6.38.93-4.62 4.5 1.09 6.36L12 17.27l-5.7 3 1.09-6.36-4.62-4.5 6.38-.93z" transform="translate(25 56)" fill="#F5C542"/>
+		<text x="54" y="70" class="label">Total Stars Earned:</text>
+		<text x="316" y="70" class="value" text-anchor="end">4</text>
+	</g>
+	<g>
+		<g transform="translate(25 82)" fill="none" stroke="#2ECC71" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5v14m10-14v14M7 12h10"/><circle cx="7" cy="5" r="2"/><circle cx="17" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="19" r="2"/></g>
+		<text x="54" y="96" class="label">Total Commits (last year):</text>
+		<text x="316" y="96" class="value" text-anchor="end">285</text>
+	</g>
+	<g>
+		<g transform="translate(25 108)" fill="none" stroke="#A970FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6v12m10-12v7a4 4 0 0 1-4 4h-1"/><circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="17" cy="5" r="2"/></g>
+		<text x="54" y="122" class="label">Total PRs:</text>
+		<text x="316" y="122" class="value" text-anchor="end">38</text>
+	</g>
+	<g>
+		<g transform="translate(25 134)" fill="none" stroke="#FF5C5C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3h.01"/></g>
+		<text x="54" y="148" class="label">Total Issues:</text>
+		<text x="316" y="148" class="value" text-anchor="end">42</text>
+	</g>
+	<g>
+		<g transform="translate(25 160)" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16M8 7h8"/></g>
+		<text x="54" y="174" class="label">Contributed to (last year):</text>
+		<text x="316" y="174" class="value" text-anchor="end">10</text>
+	</g>
+	<circle cx="400" cy="112" r="42" fill="#0B0F14" stroke="#1E293B" stroke-width="6"/>
+	<circle cx="400" cy="112" r="42" fill="none" stroke="#8B5CF6" stroke-width="6" stroke-linecap="round" stroke-dasharray="150 264" transform="rotate(-90 400 112)"/>
+	<path fill="#E2E8F0" transform="translate(370 82) scale(2.5)" d="M12 .297a12 12 0 0 0-3.794 23.387c.6.111.82-.261.82-.577v-2.234c-3.338.726-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.237 1.84 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.418-1.305.762-1.605-2.665-.3-5.467-1.333-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.5 11.5 0 0 1 6.006 0c2.292-1.552 3.297-1.23 3.297-1.23.655 1.653.243 2.873.12 3.176.77.84 1.234 1.91 1.234 3.221 0 4.61-2.807 5.628-5.479 5.921.43.371.823 1.102.823 2.222v3.293c0 .319.216.694.825.576A12.001 12.001 0 0 0 12 .297"/>
+</svg>
