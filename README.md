@@ -8,30 +8,78 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 ## Selected systems
 
-### [WaveNest Studio](https://wavenest.vercel.app)
-**Challenge:** Give audio creators a browser workspace for evaluating references and sound.  
-**Architecture:** Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.  
-**Stack:** Next.js, TypeScript, Web Audio API.
-
-### Real-Time Urban Traffic Detection & Tracking
-**Challenge:** Detect and track multiple road users in dense Saddar, Karachi traffic footage.  
-**Architecture:** Ultralytics YOLOv11 performs multi-class detection and ByteTrack associates detections across frames.  
-**Stack:** Python, YOLOv11, ByteTrack, OpenCV.
-
-### [Vision Studio](https://github.com/murtazakhanpro/Vision_Studio)
-**Challenge:** Serve multiple computer vision tasks through one interface.  
-**Architecture:** CPU-optimized Flask inference supports object detection, instance segmentation, pose estimation, and oriented bounding boxes in a Docker container.  
-**Stack:** Python, Flask, Ultralytics, PyTorch, OpenCV, Docker.
-
-### Agentic AI & RAG Automation Suite
-**Challenge:** Connect retrieval and multi-step reasoning to repeatable business workflows.  
-**Architecture:** LangGraph and LangChain orchestrate agents and retrieval, FastAPI serves application endpoints, and n8n coordinates integrations with LLM APIs.  
-**Stack:** LangGraph, LangChain, FastAPI, OpenAI, Anthropic, Groq, n8n.
-
-### [Swift-HCM Lite](https://github.com/murtazakhanpro/Swift-HCM-Lite)
-**Challenge:** Unify attendance, leave, and payroll workflows.  
-**Architecture:** React and TypeScript dashboards connect to a FastAPI service using SQLAlchemy and PostgreSQL.  
-**Stack:** React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL.
+<table width="100%" border="0" cellpadding="10" cellspacing="10">
+  <tr>
+    <td colspan="2" valign="top" bgcolor="#1E222D">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:A855F7&height=60&text=WaveNest%20Studio&fontSize=24&fontColor=FFFFFF&fontAlignY=52&width=900" width="100%" alt="WaveNest Studio" />
+      <br/><br/>
+      <b>Challenge:</b> Give audio creators a browser workspace for evaluating references and sound.<br/>
+      <b>Architecture:</b> Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-282D3C?style=flat-square&logo=nextdotjs&logoColor=C4B5FD" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-282D3C?style=flat-square&logo=typescript&logoColor=C4B5FD" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Web_Audio_API-282D3C?style=flat-square&logo=soundcharts&logoColor=C4B5FD" alt="Web Audio API" />
+      <br/><br/>
+      <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-8B5CF6?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="WaveNest Studio Live App" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" bgcolor="#1E222D">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:A855F7&height=55&text=Real-Time%20Urban%20Traffic%20Detection&fontSize=19&fontColor=FFFFFF&fontAlignY=52&width=450" width="100%" alt="Real-Time Urban Traffic Detection & Tracking" />
+      <br/><br/>
+      <b>Challenge:</b> Detect and track multiple road users in dense Saddar, Karachi traffic footage.<br/>
+      <b>Architecture:</b> Ultralytics YOLOv11 performs multi-class detection and ByteTrack associates detections across frames.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-282D3C?style=flat-square&logo=python&logoColor=C4B5FD" alt="Python" />
+      <img src="https://img.shields.io/badge/YOLOv11-282D3C?style=flat-square&logo=ultralytics&logoColor=C4B5FD" alt="YOLOv11" />
+      <img src="https://img.shields.io/badge/ByteTrack-282D3C?style=flat-square&logo=target&logoColor=C4B5FD" alt="ByteTrack" />
+      <img src="https://img.shields.io/badge/OpenCV-282D3C?style=flat-square&logo=opencv&logoColor=C4B5FD" alt="OpenCV" />
+    </td>
+    <td width="50%" valign="top" bgcolor="#1E222D">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:A855F7&height=55&text=Vision%20Studio&fontSize=21&fontColor=FFFFFF&fontAlignY=52&width=450" width="100%" alt="Vision Studio" />
+      <br/><br/>
+      <b>Challenge:</b> Serve multiple computer vision tasks through one interface.<br/>
+      <b>Architecture:</b> CPU-optimized Flask inference supports object detection, instance segmentation, pose estimation, and oriented bounding boxes in a Docker container.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-282D3C?style=flat-square&logo=python&logoColor=C4B5FD" alt="Python" />
+      <img src="https://img.shields.io/badge/Flask-282D3C?style=flat-square&logo=flask&logoColor=C4B5FD" alt="Flask" />
+      <img src="https://img.shields.io/badge/PyTorch-282D3C?style=flat-square&logo=pytorch&logoColor=C4B5FD" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/OpenCV-282D3C?style=flat-square&logo=opencv&logoColor=C4B5FD" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/Docker-282D3C?style=flat-square&logo=docker&logoColor=C4B5FD" alt="Docker" />
+      <br/><br/>
+      <a href="https://github.com/murtazakhanpro/Vision_Studio"><img src="https://img.shields.io/badge/REPO-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Vision Studio Repo" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" bgcolor="#1E222D">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:A855F7&height=55&text=Agentic%20AI%20and%20RAG%20Suite&fontSize=19&fontColor=FFFFFF&fontAlignY=52&width=450" width="100%" alt="Agentic AI and RAG Automation Suite" />
+      <br/><br/>
+      <b>Challenge:</b> Connect retrieval and multi-step reasoning to repeatable business workflows.<br/>
+      <b>Architecture:</b> LangGraph and LangChain orchestrate agents and retrieval, FastAPI serves application endpoints, and n8n coordinates integrations with LLM APIs.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/LangGraph-282D3C?style=flat-square&logo=langgraph&logoColor=C4B5FD" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/LangChain-282D3C?style=flat-square&logo=langchain&logoColor=C4B5FD" alt="LangChain" />
+      <img src="https://img.shields.io/badge/FastAPI-282D3C?style=flat-square&logo=fastapi&logoColor=C4B5FD" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/OpenAI-282D3C?style=flat-square&logo=openai&logoColor=C4B5FD" alt="OpenAI" />
+      <img src="https://img.shields.io/badge/Anthropic-282D3C?style=flat-square&logo=anthropic&logoColor=C4B5FD" alt="Anthropic" />
+      <img src="https://img.shields.io/badge/Groq-282D3C?style=flat-square&logo=groq&logoColor=C4B5FD" alt="Groq" />
+      <img src="https://img.shields.io/badge/n8n-282D3C?style=flat-square&logo=n8n&logoColor=C4B5FD" alt="n8n" />
+    </td>
+    <td width="50%" valign="top" bgcolor="#1E222D">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:A855F7&height=55&text=Swift-HCM%20Lite&fontSize=21&fontColor=FFFFFF&fontAlignY=52&width=450" width="100%" alt="Swift-HCM Lite" />
+      <br/><br/>
+      <b>Challenge:</b> Unify attendance, leave, and payroll workflows.<br/>
+      <b>Architecture:</b> React and TypeScript dashboards connect to a FastAPI service using SQLAlchemy and PostgreSQL.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-282D3C?style=flat-square&logo=react&logoColor=C4B5FD" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-282D3C?style=flat-square&logo=typescript&logoColor=C4B5FD" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/FastAPI-282D3C?style=flat-square&logo=fastapi&logoColor=C4B5FD" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/PostgreSQL-282D3C?style=flat-square&logo=postgresql&logoColor=C4B5FD" alt="PostgreSQL" />
+      <br/><br/>
+      <a href="https://github.com/murtazakhanpro/Swift-HCM-Lite"><img src="https://img.shields.io/badge/REPO-8B5CF6?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Swift-HCM Lite Repo" /></a>
+    </td>
+  </tr>
+</table>
 
 ## Experience & credentials
 
@@ -85,18 +133,18 @@ I build Python and TypeScript services that bring these capabilities into full-s
 ## GitHub activity
 
 <div align="center">
-	<img width="100%" src="assets/github-streak.svg" alt="GitHub streak for murtazakhanpro" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=false&card_width=896&background=0B0F14&border=1E293B&stroke=1E293B&ring=8B5CF6&fire=76B900&currStreakNum=10B981&sideNums=E2E8F0&currStreakLabel=8B5CF6&sideLabels=E2E8F0&dates=E2E8F0" alt="GitHub Streak" />
 </div>
 
-<table width="100%" border="0" bgcolor="#0B0F14" cellpadding="0" cellspacing="12">
-	<tr>
-		<td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
-			<img width="100%" src="assets/github-stats.svg" alt="Ghulam Murtaza Khan's GitHub stats" />
-		</td>
-		<td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
-			<img width="100%" src="assets/github-languages.svg" alt="Most used programming languages for murtazakhanpro" />
-		</td>
-	</tr>
+<table width="100%" border="1" bordercolor="#1E293B" bgcolor="#0B0F14" cellpadding="0" cellspacing="12">
+  <tr>
+    <td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&bg_color=0B0F14&border_color=1E293B&title_color=8B5CF6&text_color=E2E8F0&icon_color=76B900&ring_color=8B5CF6&hide_border=true&count_private=true&card_width=430" alt="Ghulam Murtaza Khan's GitHub stats" />
+    </td>
+    <td width="50%" height="195" align="center" valign="middle" bgcolor="#0B0F14" bordercolor="#1E293B">
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&bg_color=0B0F14&border_color=1E293B&title_color=8B5CF6&text_color=E2E8F0&icon_color=76B900&hide_border=true&card_width=430" alt="Most used programming languages" />
+    </td>
+  </tr>
 </table>
 
 <h2><img src="assets/connect/heading.svg" width="170" alt="Connect" /></h2>
