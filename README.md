@@ -197,11 +197,12 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 <img src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0B0F14&title_color=A855F7&icon_color=8B5CF6&text_color=E5E5E5&border_color=6D28D9" alt="Ghulam Murtaza Khan's GitHub Stats" height="175" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F14&title_color=A855F7&text_color=E5E5E5&border_color=6D28D9" alt="Most Used Languages" height="175" />
-<img src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=true&background=0B0F14&ring=8B5CF6&fire=A855F7&currStreakLabel=A855F7&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&dates=A3A3A3" alt="GitHub Streak" height="175" />
+<img src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=true&background=0B0F14&ring=8B5CF6&fire=A855F7&currStreakLabel=A855F7&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&dates=A3A3A3" alt="GitHub Streak" weith = "100" height="275" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=murtazakhanpro&theme=react-dark&hide_border=true&bg_color=0B0F14&color=A855F7&line=7C3AED&point=C084FC&area=true&area_color=6D28D9" alt="Contribution Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazakhanpro&theme=github-compact&area=true&hide_border=true&grid=false&from=2026-01-01&to=2026-12-20" alt="Contribution Activity Graph" width="100%" />
+
 
 </div>
 
