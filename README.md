@@ -22,7 +22,7 @@ I build Python and TypeScript services that bring these capabilities into full-s
 <a href="https://www.kaggle.com/murtazakhanpro"><img src="https://img.shields.io/badge/Kaggle-111111?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
 <a href="https://orcid.org/0009-0004-4797-1266"><img src="https://img.shields.io/badge/ORCID-111111?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
 <a href="mailto:murtazakhan.mzk@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-
+<a href="https://www.murtazaalikhan.com"><img src="https://img.shields.io/badge/Website-6D28D9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
 </div>
 
 <div align="center">
