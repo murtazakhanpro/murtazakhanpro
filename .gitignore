@@ -1,19 +1,23 @@
-# ==============================================================================
-# MURTAZA ALI KHAN — PROPRIETARY REPOSITORY GITIGNORE
-# Strategy: Whitelist-only — blocks everything EXCEPT essential README assets.
-# Public files: README.md, LICENSE, .gitignore, assets/
-# All other raw/temp files stay private.
-# ==============================================================================
-
-# Block everything by default
+﻿# Public GitHub profile repository: only README and referenced assets are allowed.
+# Git ignore rules do not protect files that have already been committed.
 *
 .*
 
-# ── Whitelist: Core README public files ──
 !README.md
 !LICENSE
 !.gitignore
-
-# ── Whitelist: Unified assets directory ──
 !assets/
-!assets/**
+!assets/badges/
+!assets/badges/cpp-essentials.svg
+!assets/badges/credly-wallet.svg
+!assets/badges/google-ai-essentials-v1.png
+!assets/badges/google-prompting-essentials.1.png
+!assets/badges/heading.svg
+!assets/badges/supervised-machine-learning.svg
+!assets/connect/
+!assets/connect/email.svg
+!assets/connect/heading.svg
+!assets/connect/intro.svg
+!assets/connect/kaggle.svg
+!assets/connect/linkedin.svg
+!assets/connect/orcid.svg
