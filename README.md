@@ -108,16 +108,14 @@ I build Python and TypeScript services that bring these capabilities into full-s
 <table width="100%" border="0" cellpadding="12" cellspacing="8">
 	<tr>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
-			<a href="https://www.credly.com/earner/earned/badge/3441b766-1f09-4a2b-8f55-e18811939b9e">
-				<img width="140" src="https://images.credly.com/images/36ecc7ff-8ccf-4bd8-83a7-6f35797e0b64/linkedin_thumb_blob" alt="Google AI Fundamentals badge" />
+			<a href="https://www.credly.com/badges/64314027-5b20-4d27-b2b9-558a3184d212/public_url">
+				<img width="150" src="assets/badges/google-ai-essentials-v1.png" alt="Google AI Essentials V1 badge — view on Credly" />
 			</a>
-			<br/><img width="200" src="assets/badges/google-ai-fundamentals.svg" alt="Google AI Fundamentals — Coursera · Credly" />
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
-			<a href="https://www.credly.com/earner/earned/badge/6a6c4107-8799-4ccf-af36-4ffcc3cbab6d">
-				<img width="140" src="https://images.credly.com/images/fb6dc8be-1471-4aab-b2ab-da1f76080ecf/linkedin_thumb_blob" alt="Google AI for Brainstorming and Planning badge" />
+			<a href="https://www.credly.com/badges/d1187e14-0620-4e48-a3a5-c07c1a39faf3/public_url">
+				<img width="150" src="assets/badges/google-prompting-essentials.1.png" alt="Google AI Prompt Essentials badge — view on Credly" />
 			</a>
-			<br/><img width="200" src="assets/badges/google-ai-planning.svg" alt="Google AI for Brainstorming and Planning — Coursera · Credly" />
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/7738bc76-65c7-4bef-9d69-7143aa785b9a/public_url">
