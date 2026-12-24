@@ -1,4 +1,4 @@
-﻿# Public GitHub profile repository: only README and referenced assets are allowed.
+# Public GitHub profile repository: only README and referenced assets are allowed.
 # Git ignore rules do not protect files that have already been committed.
 *
 .*
@@ -8,7 +8,7 @@
 !.gitignore
 !assets/
 !assets/badges/
-!assets/badges/cpp-essentials.svg
+!assets/badges/cpp-essentials.png
 !assets/badges/credly-wallet.svg
 !assets/badges/google-ai-essentials-v1.png
 !assets/badges/google-prompting-essentials.1.png
