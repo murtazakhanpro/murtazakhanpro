@@ -34,6 +34,15 @@ I build Python and TypeScript services that bring these capabilities into full-s
 <table width="100%" border="0" cellpadding="10" cellspacing="10">
   <tr>
     <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Simple%20GPT&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Simple GPT" />
+      <br/><br/>
+      <b>Challenge:</b> Explore how GPT-style generative AI can power natural language conversations.<br/>
+      <b>Architecture:</b> A compact GPT project focused on conversational text generation and the core ideas behind language models.<br/>
+      <b>Stack:</b> GPT, generative AI, conversational AI.
+      <br/><br/><br/><br/>
+      <a href="https://github.com/murtazakhanpro/Simple_GPT"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Simple GPT Repo" /></a>
+    </td>
+    <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=WaveNest%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="WaveNest Studio" />
       <br/><br/>
       <b>Challenge:</b> Give audio creators a browser workspace for evaluating references and sound.<br/>
@@ -42,6 +51,8 @@ I build Python and TypeScript services that bring these capabilities into full-s
       <br/><br/>
       <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="WaveNest Studio Live App" /></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Urban%20Traffic%20Detection&fontSize=19&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Real-Time Urban Traffic Detection & Tracking" />
       <br/><br/>
@@ -51,8 +62,6 @@ I build Python and TypeScript services that bring these capabilities into full-s
       <br/><br/>
       <a href="https://github.com/murtazakhanpro"><img src="https://img.shields.io/badge/PROFILE-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" /></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Vision%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Vision Studio" />
       <br/><br/>
@@ -62,6 +71,8 @@ I build Python and TypeScript services that bring these capabilities into full-s
       <br/><br/>
       <a href="https://github.com/murtazakhanpro/Vision_Studio"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Vision Studio Repo" /></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Agentic%20AI%20and%20RAG%20Suite&fontSize=18&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Agentic AI & RAG Automation Suite" />
       <br/><br/>
@@ -71,25 +82,14 @@ I build Python and TypeScript services that bring these capabilities into full-s
       <br/><br/>
       <a href="https://github.com/murtazakhanpro"><img src="https://img.shields.io/badge/PROFILE-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" /></a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Swift-HCM%20Lite&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Swift-HCM Lite" />
       <br/><br/>
       <b>Challenge:</b> Unify attendance, leave, and payroll workflows.<br/>
       <b>Architecture:</b> React and TypeScript dashboards connect to a FastAPI service using SQLAlchemy and PostgreSQL.<br/>
       <b>Stack:</b> React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL.
-      <br/><br/>
+      <br/><br/><br/><br/>
       <a href="https://github.com/murtazakhanpro/Swift-HCM-Lite"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Swift-HCM Lite Repo" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=ML%20Evaluation%20Pipelines&fontSize=19&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="ML Evaluation & Analytics Pipelines" />
-      <br/><br/>
-      <b>Challenge:</b> Standardize reproducible training, NLP filtering, and metric auditing across datasets.<br/>
-      <b>Architecture:</b> Modular scikit-learn and TF-IDF/SVM workflows with stratified cross-validation, precision/recall/F1 tracking, and ROC-AUC reporting.<br/>
-      <b>Stack:</b> Python, scikit-learn, pandas, NumPy.
-      <br/><br/>
-      <a href="https://github.com/murtazakhanpro"><img src="https://img.shields.io/badge/PROFILE-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" /></a>
     </td>
   </tr>
 </table>
@@ -114,7 +114,7 @@ I build Python and TypeScript services that bring these capabilities into full-s
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/d1187e14-0620-4e48-a3a5-c07c1a39faf3/public_url">
-				<img width="150" src="assets/badges/google-prompting-essentials.1.png" alt="Google AI Prompt Essentials badge — view on Credly" />
+				<img width="100" src="assets/badges/google-prompting-essentials.1.png" alt="Google AI Prompt Essentials badge — view on Credly" />
 			</a>
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
