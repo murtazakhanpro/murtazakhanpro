@@ -109,25 +109,27 @@ I build Python and TypeScript services that bring these capabilities into full-s
 	<tr>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/64314027-5b20-4d27-b2b9-558a3184d212/public_url">
-				<img width="150" src="assets/badges/google-ai-essentials-v1.png" alt="Google AI Essentials V1 badge — view on Credly" />
+				<img width="120" height="120" src="assets/badges/google-ai-essentials-v1.png" alt="Google AI Essentials badge" />
 			</a>
+			<br/><strong>Google AI Essentials</strong>
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/d1187e14-0620-4e48-a3a5-c07c1a39faf3/public_url">
-				<img width="100" src="assets/badges/google-prompting-essentials.1.png" alt="Google AI Prompt Essentials badge — view on Credly" />
+				<img width="120" height="120" src="assets/badges/google-prompting-essentials.1.png" alt="Google Prompting Essentials badge" />
 			</a>
+			<br/><strong>Google Prompting Essentials</strong>
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/7738bc76-65c7-4bef-9d69-7143aa785b9a/public_url">
-				<img width="140" src="https://images.credly.com/images/fd262680-b0e1-41e0-bd03-6f9ea2b0c4e8/linkedin_thumb_image.png" alt="C++ Essentials 1 badge issued by Cisco" />
+				<img width="120" height="120" src="assets/badges/cpp-essentials.png" alt="Cisco Networking Academy C++ Essentials 1 badge" />
 			</a>
-			<br/><img width="200" src="assets/badges/cpp-essentials.svg" alt="C++ Essentials 1 — Cisco · Credly" />
+			<br/><strong>C++ Essentials 1 - Cisco</strong>
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.coursera.org/account/accomplishments/verify/OYS34AEB7J8N">
-				<img width="140" src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N.jpeg" alt="Verified DeepLearning.AI supervised machine learning certificate" />
+				<img width="120" src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N.jpeg" alt="Verified Supervised Machine Learning certificate" />
 			</a>
-			<br/><img width="200" src="assets/badges/supervised-machine-learning.svg" alt="Supervised Machine Learning — DeepLearning.AI · Stanford Online" />
+			<br/><br/><strong>Supervised Machine Learning</strong><br/>DeepLearning.AI and Stanford Online
 		</td>
 	</tr>
 </table>
