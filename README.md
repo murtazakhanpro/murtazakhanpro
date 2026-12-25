@@ -31,6 +31,13 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 ## Selected systems
 
+### Bijli Buddy
+
+AI electricity bill auditor for Pakistan. Upload a photo or PDF to extract bill details with Gemini Vision, check arithmetic, explore trends, and see forecasts.
+
+- Repository: https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-
+- Live app: https://bijli-buddy-one.vercel.app/
+
 <table width="100%" border="0" cellpadding="10" cellspacing="10">
   <tr>
     <td width="50%" valign="top">
