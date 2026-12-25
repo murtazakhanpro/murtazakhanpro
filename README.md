@@ -31,13 +31,6 @@ I build Python and TypeScript services that bring these capabilities into full-s
 
 ## Selected systems
 
-### Bijli Buddy
-
-AI electricity bill auditor for Pakistan. Upload a photo or PDF to extract bill details with Gemini Vision, check arithmetic, explore trends, and see forecasts.
-
-- Repository: https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-
-- Live app: https://bijli-buddy-one.vercel.app/
-
 <table width="100%" border="0" cellpadding="10" cellspacing="10">
   <tr>
     <td width="50%" valign="top">
@@ -49,16 +42,17 @@ AI electricity bill auditor for Pakistan. Upload a photo or PDF to extract bill 
       <br/><br/><br/><br/>
       <a href="https://github.com/murtazakhanpro/Simple_GPT"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Simple GPT Repo" /></a>
     </td>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=WaveNest%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="WaveNest Studio" />
+      <td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Bijli%20Buddy&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Bijli Buddy" />
       <br/><br/>
-      <b>Challenge:</b> Give audio creators a browser workspace for evaluating references and sound.<br/>
-      <b>Architecture:</b> Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.<br/>
-      <b>Stack:</b> Next.js, TypeScript, Web Audio API.
+      <b>Challenge:</b> Help Pakistani households understand electricity bills and check their totals.<br/>
+      <b>Architecture:</b> Gemini Vision extracts bill details from photos or PDFs; deterministic checks, trends, forecasts, and chat help explain results.<br/>
+      <b>Stack:</b> React, TypeScript, Python, FastAPI, Gemini, pandas.
       <br/><br/>
-      <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="WaveNest Studio Live App" /></a>
+      <a href="https://bijli-buddy-one.vercel.app/"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Bijli Buddy Live App" /></a>
+<a href="https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Bijli Buddy Repo" /></a>
     </td>
-  </tr>
+</tr>
   <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Urban%20Traffic%20Detection&fontSize=19&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Real-Time Urban Traffic Detection & Tracking" />
@@ -99,7 +93,17 @@ AI electricity bill auditor for Pakistan. Upload a photo or PDF to extract bill 
       <a href="https://github.com/murtazakhanpro/Swift-HCM-Lite"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Swift-HCM Lite Repo" /></a>
     </td>
   </tr>
-</table>
+<tr>
+	<td width="50%" valign="top">
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=WaveNest%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="WaveNest Studio" />
+      <br/><br/>
+      <b>Challenge:</b> Give audio creators a browser workspace for evaluating references and sound.<br/>
+      <b>Architecture:</b> Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.<br/>
+      <b>Stack:</b> Next.js, TypeScript, Web Audio API.
+      <br/><br/>
+      <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="WaveNest Studio Live App" /></a>
+    </td>
+</tr></table>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
