@@ -54,16 +54,8 @@ I build Python and TypeScript services that bring these capabilities into full-s
     </td>
 </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Urban%20Traffic%20Detection&fontSize=19&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Real-Time Urban Traffic Detection & Tracking" />
-      <br/><br/>
-      <b>Challenge:</b> Detect and track multiple road users in dense Saddar, Karachi traffic footage.<br/>
-      <b>Architecture:</b> Ultralytics YOLOv11 performs multi-class detection and ByteTrack associates detections across frames.<br/>
-      <b>Stack:</b> Python, YOLOv11, ByteTrack, OpenCV.
-      <br/><br/>
-      <a href="https://github.com/murtazakhanpro"><img src="https://img.shields.io/badge/PROFILE-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" /></a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Lyntica%20BI&fontSize=20&fontColor=FFFFFF&fontAlign=54&width=450" width="100%" alt="Lyntica BI" /><br/><br/><b>Focus:</b> A property portfolio dashboard and monthly billing API demo for Pakistan.<br/><b>Features:</b> Rent and utility analytics, a demo ledger, reminders and downloadable challans.<br/><b>Stack:</b> TypeScript, Python.<br/><br/><a href="https://github.com/murtazakhanpro/lyntica_property_management_system"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Lyntica BI Repo" /></a></td>
+	  <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Vision%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Vision Studio" />
       <br/><br/>
       <b>Challenge:</b> Serve multiple computer vision tasks through one interface.<br/>
@@ -74,16 +66,8 @@ I build Python and TypeScript services that bring these capabilities into full-s
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Agentic%20AI%20and%20RAG%20Suite&fontSize=18&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Agentic AI & RAG Automation Suite" />
-      <br/><br/>
-      <b>Challenge:</b> Connect retrieval and multi-step reasoning to repeatable business workflows.<br/>
-      <b>Architecture:</b> LangGraph and LangChain orchestrate agents and retrieval, FastAPI serves application endpoints, and n8n coordinates integrations with LLM APIs.<br/>
-      <b>Stack:</b> LangGraph, LangChain, FastAPI, OpenAI, Anthropic, Groq, n8n.
-      <br/><br/>
-      <a href="https://github.com/murtazakhanpro"><img src="https://img.shields.io/badge/PROFILE-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Profile" /></a>
-    </td>
-    <td width="50%" valign="top">
+    <td width="50%" valign="top"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Enterprise%20Data%20Science&fontSize=18&fontColor=FFFFFF&fontAlign=54&width=450" width="100%" alt="Enterprise Data Science Portfolio" /><br/><br/><b>Focus:</b> Applied data science projects spanning preprocessing, model evaluation, NLP and interactive applications.<br/><b>Stack:</b> Python.<br/><br/><a href="https://github.com/murtazakhanpro/enterprise-data-science-portfolio"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Enterprise Data Science Portfolio Repo" /></a></td>
+	  <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Swift-HCM%20Lite&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Swift-HCM Lite" />
       <br/><br/>
       <b>Challenge:</b> Unify attendance, leave, and payroll workflows.<br/>
@@ -93,17 +77,7 @@ I build Python and TypeScript services that bring these capabilities into full-s
       <a href="https://github.com/murtazakhanpro/Swift-HCM-Lite"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Swift-HCM Lite Repo" /></a>
     </td>
   </tr>
-<tr>
-	<td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=WaveNest%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="WaveNest Studio" />
-      <br/><br/>
-      <b>Challenge:</b> Give audio creators a browser workspace for evaluating references and sound.<br/>
-      <b>Architecture:</b> Next.js and the Web Audio API power a 20 Hz–20 kHz FFT spectrum, stereo phase goniometer, oscilloscope, BS.1770 LUFS metering, and BPM/key estimation. Server routes support reference loading.<br/>
-      <b>Stack:</b> Next.js, TypeScript, Web Audio API.
-      <br/><br/>
-      <a href="https://wavenest.vercel.app"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="WaveNest Studio Live App" /></a>
-    </td>
-</tr></table>
+</table>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
