@@ -1,94 +1,50 @@
-<!-- ============================================================
-     PROFILE: Ghulam Murtaza Khan — Purple & Adaptive Theme
-     ============================================================ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F14,65:07324D,100:0284C7&height=140&text=Ghulam%20Murtaza%20Khan&fontSize=44&fontColor=FFFFFF&fontAlignY=53" alt="Ghulam Murtaza Khan" width="100%" />
+</p>
 
-<div align="center">
+<h3 align="center">AI & Machine Learning Engineer | Full-Stack AI Systems Architect</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:6D28D9,100:A855F7&height=170&section=header&text=Ghulam%20Murtaza%20Khan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Ghulam Murtaza Khan" />
+<p align="center">
+  <a href="https://www.murtazaalikhan.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0284C7?style=flat-square" /></a>
+  <a href="https://www.kaggle.com/murtazakhanpro"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-0B0F14?style=flat-square" /></a>
+  <a href="https://scholar.google.com/citations?user=CTsW2CQAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-0284C7?style=flat-square" /></a>
+  <a href="https://orcid.org/0009-0004-4797-1266"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0B0F14?style=flat-square" /></a>
+  <a href="https://www.linkedin.com/in/murtazakhanworld"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0284C7?style=flat-square" /></a>
+  <a href="mailto:murtazakhan.mzk@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-0B0F14?style=flat-square" /></a>
+</p>
 
-### AI & Machine Learning Systems Engineer
+I build AI applications that connect models to APIs and web interfaces. My work spans agentic AI, retrieval-augmented generation (RAG), computer vision and predictive ML for tabular data.
 
-I ship end-to-end AI systems that connect model inference to usable web applications.  
-My work spans agent orchestration, retrieval-augmented generation, and real-time computer vision.  
-I build Python and TypeScript services that bring these capabilities into full-stack products.
+## Selected applications
 
-<br/>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Bijli Buddy](https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-)** · [Live app](https://bijli-buddy-one.vercel.app/) | Reads electricity bills from photos or PDFs and checks the charges against the printed total. | Gemini Vision, Python, FastAPI, React |
+| **[YOLO Vision Studio](https://github.com/murtazakhanpro/Vision_Studio)** | Detects and segments objects, estimates poses and draws rotated boxes on images, video and webcam feeds. | YOLO, OpenCV, Flask, Docker |
+| **[Pak GPT](https://github.com/murtazakhanpro/Simple_GPT)** | Keeps separate chat histories and carries saved facts across conversations using local SQLite storage. | LangGraph, Groq, FastAPI, Streamlit |
+| **[Swift-HCM Lite](https://github.com/murtazakhanpro/Swift-HCM-Lite)** | Connects employee records, attendance, leave and payroll in a single HR application. | React, FastAPI, SQLAlchemy, PostgreSQL |
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=680&lines=Agentic+AI+%2B+RAG+Orchestration;Real-Time+Computer+Vision+Systems;Full-Stack+Python+%26+TypeScript+AI+Products" alt="Typing SVG" />
+## Data science and computer vision
 
-<br/>
+- **Licence plate detection** · [Kaggle notebook](https://www.kaggle.com/code/murtazakhanpro/licence-plate-detection-alpds) · [Streamlit application](https://github.com/murtazakhanpro/licence_plate_StreamlitDeployment). The app runs a YOLO model on uploaded images.
+- **[Enterprise Data Science Portfolio](https://github.com/murtazakhanpro/enterprise-data-science-portfolio)** · Python projects covering preprocessing, model evaluation, NLP and interactive applications.
+- **[Lyntica BI](https://github.com/murtazakhanpro/lyntica_property_management_system)** · Property billing demo with rent and utility analytics, an in-memory ledger and downloadable payment slips.
 
-<a href="https://www.linkedin.com/in/murtazakhanworld"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.kaggle.com/murtazakhanpro"><img src="https://img.shields.io/badge/Kaggle-111111?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://orcid.org/0009-0004-4797-1266"><img src="https://img.shields.io/badge/ORCID-111111?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" /></a>
-<a href="mailto:murtazakhan.mzk@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.murtazaalikhan.com"><img src="https://img.shields.io/badge/Website-6D28D9?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-</div>
+## Engineering stack
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
-
-## Selected systems
-
-<table width="100%" border="0" cellpadding="10" cellspacing="10">
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Simple%20GPT&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Simple GPT" />
-      <br/><br/>
-      <b>Challenge:</b> Explore how GPT-style generative AI can power natural language conversations.<br/>
-      <b>Architecture:</b> A compact GPT project focused on conversational text generation and the core ideas behind language models.<br/>
-      <b>Stack:</b> GPT, generative AI, conversational AI.
-      <br/><br/><br/><br/>
-      <a href="https://github.com/murtazakhanpro/Simple_GPT"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Simple GPT Repo" /></a>
-    </td>
-      <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Bijli%20Buddy&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Bijli Buddy" />
-      <br/><br/>
-      <b>Challenge:</b> Help Pakistani households understand electricity bills and check their totals.<br/>
-      <b>Architecture:</b> Gemini Vision extracts bill details from photos or PDFs; deterministic checks, trends, forecasts, and chat help explain results.<br/>
-      <b>Stack:</b> React, TypeScript, Python, FastAPI, Gemini, pandas.
-      <br/><br/>
-      <a href="https://bijli-buddy-one.vercel.app/"><img src="https://img.shields.io/badge/LIVE_APP-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Bijli Buddy Live App" /></a>
-<a href="https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Bijli Buddy Repo" /></a>
-    </td>
-</tr>
-  <tr>
-    <td width="50%" valign="top"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Lyntica%20BI&fontSize=20&fontColor=FFFFFF&fontAlign=54&width=450" width="100%" alt="Lyntica BI" /><br/><br/><b>Focus:</b> A property portfolio dashboard and monthly billing API demo for Pakistan.<br/><b>Features:</b> Rent and utility analytics, a demo ledger, reminders and downloadable challans.<br/><b>Stack:</b> TypeScript, Python.<br/><br/><a href="https://github.com/murtazakhanpro/lyntica_property_management_system"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Lyntica BI Repo" /></a></td>
-	  <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Vision%20Studio&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Vision Studio" />
-      <br/><br/>
-      <b>Challenge:</b> Serve multiple computer vision tasks through one interface.<br/>
-      <b>Architecture:</b> CPU-optimized Flask inference supports object detection, instance segmentation, pose estimation, and oriented bounding boxes in a Docker container.<br/>
-      <b>Stack:</b> Python, Flask, Ultralytics, PyTorch, OpenCV, Docker.
-      <br/><br/>
-      <a href="https://github.com/murtazakhanpro/Vision_Studio"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Vision Studio Repo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Enterprise%20Data%20Science&fontSize=18&fontColor=FFFFFF&fontAlign=54&width=450" width="100%" alt="Enterprise Data Science Portfolio" /><br/><br/><b>Focus:</b> Applied data science projects spanning preprocessing, model evaluation, NLP and interactive applications.<br/><b>Stack:</b> Python.<br/><br/><a href="https://github.com/murtazakhanpro/enterprise-data-science-portfolio"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Enterprise Data Science Portfolio Repo" /></a></td>
-	  <td width="50%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,60:6D28D9,100:A855F7&height=60&text=Swift-HCM%20Lite&fontSize=20&fontColor=FFFFFF&fontAlignY=54&width=450" width="100%" alt="Swift-HCM Lite" />
-      <br/><br/>
-      <b>Challenge:</b> Unify attendance, leave, and payroll workflows.<br/>
-      <b>Architecture:</b> React and TypeScript dashboards connect to a FastAPI service using SQLAlchemy and PostgreSQL.<br/>
-      <b>Stack:</b> React, TypeScript, FastAPI, SQLAlchemy, PostgreSQL.
-      <br/><br/><br/><br/>
-      <a href="https://github.com/murtazakhanpro/Swift-HCM-Lite"><img src="https://img.shields.io/badge/REPO-6D28D9?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Swift-HCM Lite Repo" /></a>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
+| Area | Tools |
+| --- | --- |
+| Agentic AI and RAG | LangChain, LangGraph, n8n, OpenAI, Anthropic, Groq, Hugging Face |
+| Computer vision and predictive ML | YOLOv11, ByteTrack, OpenCV, PyTorch, scikit-learn, pandas |
+| APIs and production pipelines | Python, FastAPI, Flask, Node.js, PostgreSQL, Docker |
+| Web interfaces | React, Next.js, TypeScript, Vite, Tailwind CSS |
 
 ## Experience & credentials
 
 - **Data Science Intern, Oasis Infobyte** · Remote, Sep–Nov 2026. Built classification, regression, TF-IDF/SVM spam filtering, and regional unemployment analytics pipelines.
 - **Machine Learning Intern, CodeAlpha** · Remote. Built modular, cross-validated ML pipelines evaluated with precision, recall, F1 and ROC-AUC.
 
-<h2><img src="assets/badges/heading.svg" width="270" alt="Verified digital badges" /></h2>
+### Verified credentials
 
 <table width="100%" border="0" cellpadding="12" cellspacing="8">
 	<tr>
@@ -119,97 +75,27 @@ I build Python and TypeScript services that bring these capabilities into full-s
 	</tr>
 </table>
 
-<a href="https://www.credly.com/users/murtazakhanpro"><img src="assets/badges/credly-wallet.svg" width="170" alt="Credly badge wallet" /></a>
+<a href="https://www.credly.com/users/murtazakhanpro">View all Credly badges</a>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
-
-## Current learning
-
-[Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) · DeepLearning.AI and Stanford Online — in progress, 1 of 3 courses completed.
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
-
-## Production stack
-
-**AI & LLMs**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square&logo=databricks&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-111111?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-111111?style=flat-square&logo=anthropic&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-**Computer vision & ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![YOLOv11](https://img.shields.io/badge/YOLOv11-111111?style=flat-square&logo=ultralytics&logoColor=white)
-![ByteTrack](https://img.shields.io/badge/ByteTrack-0F766E?style=flat-square&logo=target&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**Backend & infrastructure**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-111111?style=flat-square&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
+[Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction) · DeepLearning.AI and Stanford Online · 1 of 3 courses completed.
 
 ## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0B0F14&title_color=A855F7&icon_color=8B5CF6&text_color=E5E5E5&border_color=6D28D9" alt="Ghulam Murtaza Khan's GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F14&title_color=A855F7&text_color=E5E5E5&border_color=6D28D9" alt="Most Used Languages" height="175" />
-<img src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=true&background=0B0F14&ring=8B5CF6&fire=A855F7&currStreakLabel=A855F7&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&dates=A3A3A3" alt="GitHub Streak" height="275" />
+<img src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0B0F14&title_color=38BDF8&icon_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Ghulam Murtaza Khan's GitHub Stats" height="175" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F14&title_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Most Used Languages" height="175" />
+<img src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=true&background=0B0F14&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&dates=A3A3A3" alt="GitHub Streak" height="175" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazakhanpro&theme=github-compact&area=true&hide_border=true&grid=false&from=2026-01-01&to=2026-12-20" alt="Contribution Activity Graph" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazakhanpro&theme=github-compact&area=true&hide_border=true&grid=false" alt="Contribution Activity Graph" width="100%" />
 
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:34A853,35:FBBC05,70:EA4335,100:4285F4&height=3&width=100%" width="100%" height="3" alt="" />
-</div>
+## Contact
 
-<h2><img src="assets/connect/heading.svg" width="170" alt="Connect" /></h2>
+Open to international remote AI engineering roles and research collaborations.
 
-<img src="assets/connect/intro.svg" width="720" alt="Open to international remote AI engineering roles and research collaborations." />
-
-<p>
-	<a href="https://www.linkedin.com/in/murtazakhanworld"><img src="assets/connect/linkedin.svg" width="120" alt="LinkedIn" /></a>&nbsp;&nbsp;
-	<a href="https://www.kaggle.com/murtazakhanpro"><img src="assets/connect/kaggle.svg" width="106" alt="Kaggle" /></a>&nbsp;&nbsp;
-	<a href="https://orcid.org/0009-0004-4797-1266"><img src="assets/connect/orcid.svg" width="100" alt="ORCID" /></a>&nbsp;&nbsp;
-	<a href="mailto:murtazakhan.mzk@gmail.com"><img src="assets/connect/email.svg" width="94" alt="Email" /></a>
-</p>
-
-<div align="center">
-
-Building reliable AI systems, from model inference to production.
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:6D28D9,100:A855F7&height=110&section=footer" width="100%" alt="" />
+[Portfolio](https://www.murtazaalikhan.com) · [Kaggle](https://www.kaggle.com/murtazakhanpro) · [Google Scholar](https://scholar.google.com/citations?user=CTsW2CQAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0004-4797-1266) · [LinkedIn](https://www.linkedin.com/in/murtazakhanworld) · [Email](mailto:murtazakhan.mzk@gmail.com)
