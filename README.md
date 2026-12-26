@@ -26,7 +26,9 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 
 ## Data science and computer vision
 
-- **Licence plate detection** · [Kaggle notebook](https://www.kaggle.com/code/murtazakhanpro/licence-plate-detection-alpds) · [Streamlit application](https://github.com/murtazakhanpro/licence_plate_StreamlitDeployment). The app runs a YOLO model on uploaded images.
+- **[Twitter Sentiment Analysis with Bidirectional LSTM](https://www.kaggle.com/code/murtazakhanpro/twitter-sentiment-analysis-with-bidirectional-lstm)** · Classifies tweets as positive, negative, neutral or irrelevant.
+- **[Animal Image Classification with MobileNetV2](https://www.kaggle.com/code/murtazakhanpro/animal-image-classification-with-mobilenetv2)** · Uses transfer learning to classify five species. [Source code](https://github.com/murtazakhanpro/Cat_Dog_Classfification_ML_Model)
+- **[Licence Plate Detection](https://github.com/murtazakhanpro/licence_plate_StreamlitDeployment)** · Runs YOLO on uploaded images in Streamlit. [YOLO setup notebook](https://www.kaggle.com/code/murtazakhanpro/yolo-setup-for-licence-plate-detection)
 - **[Enterprise Data Science Portfolio](https://github.com/murtazakhanpro/enterprise-data-science-portfolio)** · Python projects covering preprocessing, model evaluation, NLP and interactive applications.
 - **[Lyntica BI](https://github.com/murtazakhanpro/lyntica_property_management_system)** · Property billing demo with rent and utility analytics, an in-memory ledger and downloadable payment slips.
 
@@ -83,8 +85,8 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=murtazakhanpro&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0B0F14&title_color=38BDF8&icon_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Ghulam Murtaza Khan's GitHub Stats" height="175" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F14&title_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Most Used Languages" height="175" />
+<img src="https://github-stats-extended.vercel.app/api?username=murtazakhanpro&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0B0F14&title_color=38BDF8&icon_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Ghulam Murtaza Khan's GitHub Stats" height="175" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=murtazakhanpro&layout=compact&langs_count=8&hide_border=true&bg_color=0B0F14&title_color=38BDF8&text_color=E5E5E5&border_color=0284C7" alt="Most Used Languages" height="175" />
 <img src="https://streak-stats.demolab.com/?user=murtazakhanpro&hide_border=true&background=0B0F14&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=E5E5E5&dates=A3A3A3" alt="GitHub Streak" height="175" />
 
 <br/>
