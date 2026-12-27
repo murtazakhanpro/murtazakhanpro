@@ -21,7 +21,7 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 | --- | --- | --- |
 | **[Bijli Buddy](https://github.com/murtazakhanpro/Bijli_Budy_By_-Vikram_and_Murtaza-)** · [Live app](https://bijli-buddy-one.vercel.app/) | Reads electricity bills from photos or PDFs and checks the charges against the printed total. | Gemini Vision, Python, FastAPI, React |
 | **[YOLO Vision Studio](https://github.com/murtazakhanpro/Vision_Studio)** | Detects and segments objects, estimates poses and draws rotated boxes on images, video and webcam feeds. | YOLO, OpenCV, Flask, Docker |
-| **[Pak GPT](https://github.com/murtazakhanpro/Simple_GPT)** | Keeps separate chat histories and carries saved facts across conversations using local SQLite storage. | LangGraph, Groq, FastAPI, Streamlit |
+| **[Simple GPT](https://github.com/murtazakhanpro/Simple_GPT)** | Keeps separate chat histories and carries saved facts across conversations using local SQLite storage. | LangGraph, Groq, FastAPI, Streamlit |
 | **[Swift-HCM Lite](https://github.com/murtazakhanpro/Swift-HCM-Lite)** | Connects employee records, attendance, leave and payroll in a single HR application. | React, FastAPI, SQLAlchemy, PostgreSQL |
 
 ## Data science and computer vision
