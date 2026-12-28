@@ -91,7 +91,7 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 
 <br/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazakhanpro&theme=github-compact&area=true&hide_border=true&grid=false" alt="Contribution Activity Graph" width="100%" />
+<!-- <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=murtazakhanpro&theme=github-compact&area=true&hide_border=true&grid=false" alt="Contribution Activity Graph" width="100%" /> -->
 
 
 </div>
