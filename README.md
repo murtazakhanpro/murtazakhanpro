@@ -51,16 +51,18 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 <table width="100%" border="0" cellpadding="12" cellspacing="8">
 	<tr>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
-			<a href="https://www.credly.com/badges/64314027-5b20-4d27-b2b9-558a3184d212/public_url">
-				<img width="120" height="120" src="assets/badges/google-ai-essentials-v1.png" alt="Google AI Essentials badge" />
-			</a>
-			<br/><strong>Google AI Essentials</strong>
+			<img width="90" height="90" src="assets/badges/microsoft-pro-badge-github-copilot-proficient.png" alt="GitHub Copilot Pro badge, proficient" />
+			<br/><strong>GitHub Copilot Proficient</strong>
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
-			<a href="https://www.credly.com/badges/d1187e14-0620-4e48-a3a5-c07c1a39faf3/public_url">
-				<img width="120" height="120" src="assets/badges/google-prompting-essentials.1.png" alt="Google Prompting Essentials badge" />
+			<img width="90" height="90" src="assets/badges/google-ai-professional-certificate.png" alt="Google AI Professional Certificate badge" />
+			<br/><strong>Google AI Professional Certificate</strong>
+		</td>
+		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
+			<a href="https://www.coursera.org/account/accomplishments/verify/OYS34AEB7J8N">
+				<img width="120" src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N.jpeg" alt="Verified Supervised Machine Learning certificate" />
 			</a>
-			<br/><strong>Google Prompting Essentials</strong>
+			<br/><br/><strong>Supervised Machine Learning</strong><br/>DeepLearning.AI and Stanford Online
 		</td>
 		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
 			<a href="https://www.credly.com/badges/7738bc76-65c7-4bef-9d69-7143aa785b9a/public_url">
@@ -68,11 +70,19 @@ I build AI applications that connect models to APIs and web interfaces. My work 
 			</a>
 			<br/><strong>C++ Essentials 1 - Cisco</strong>
 		</td>
-		<td width="25%" align="center" valign="top" bgcolor="#0B0F14">
-			<a href="https://www.coursera.org/account/accomplishments/verify/OYS34AEB7J8N">
-				<img width="120" src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N/CERTIFICATE_LANDING_PAGE~OYS34AEB7J8N.jpeg" alt="Verified Supervised Machine Learning certificate" />
+	</tr>
+	<tr>
+		<td colspan="2" width="50%" align="center" valign="top" bgcolor="#0B0F14">
+			<a href="https://www.credly.com/badges/d1187e14-0620-4e48-a3a5-c07c1a39faf3/public_url">
+				<img width="120" height="120" src="assets/badges/google-prompting-essentials.1.png" alt="Google Prompting Essentials badge" />
 			</a>
-			<br/><br/><strong>Supervised Machine Learning</strong><br/>DeepLearning.AI and Stanford Online
+			<br/><strong>Google Prompting Essentials</strong>
+		</td>
+		<td colspan="2" width="50%" align="center" valign="top" bgcolor="#0B0F14">
+			<a href="https://www.credly.com/badges/64314027-5b20-4d27-b2b9-558a3184d212/public_url">
+				<img width="120" height="120" src="assets/badges/google-ai-essentials-v1.png" alt="Google AI Essentials badge" />
+			</a>
+			<br/><strong>Google AI Essentials</strong>
 		</td>
 	</tr>
 </table>
